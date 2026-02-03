@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Du lịch Vũng Tàu</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #FFFAFA;
+            color: #333;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+            url('https://upload.wikimedia.org/wikipedia/commons/6/6d/Vung_Tau_Beach.jpg') center/cover no-repeat;
+            height: 60vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #FFFAFA;
+            text-shadow: 2px 2px 6px black;
+        }
+
+        header h1 {
+            font-size: 48px;
+        }
+
+        /* NAV */
+        nav {
+            background-color: #c6e2ff;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #003366;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* SECTION */
+        section {
+            padding: 40px 10%;
+        }
+
+        section h2 {
+            color: #003366;
+        }
+
+        /* PLACES */
+        .places {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .place-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+            transition: transform 0.3s;
+        }
+
+        .place-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .place-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .place-card h3 {
+            margin: 10px;
+            color: #00509e;
+        }
+
+        .place-card p {
+            margin: 10px;
+            font-size: 14px;
+        }
+
+        /* FORM */
+        .form-gop-y {
+            background-color: #c6e2ff;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .form-gop-y input,
+        .form-gop-y textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+            border-radius: 5px;
+            border: 1px solid #aaa;
+        }
+
+        .form-gop-y button {
+            background-color: #00509e;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .form-gop-y button:hover {
+            background-color: #003366;
+        }
+
+        /* TABLE */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th {
+            background-color: #00509e;
+            color: white;
+            padding: 10px;
+        }
+
+        td {
+            border: 1px solid #aaa;
+            padding: 8px;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #c6e2ff;
+            color: #003366;
+            padding: 20px 0;
+            text-align: center;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Khám Phá Du Lịch Vũng Tàu</h1>
+</header>
+
+<nav>
+    <a href="#gioi-thieu">Trang chủ</a>
+    <a href="#diem-den">Điểm đến</a>
+    <a href="#am-thuc">Ẩm thực</a>
+    <a href="#lien-he">Liên hệ</a>
+</nav>
+
+<section id="gioi-thieu">
+    <h2>Giới thiệu về Vũng Tàu</h2>
+    <p>
+        Vũng Tàu là một trong những địa điểm du lịch biển nổi tiếng nhất
+        tại miền Nam Việt Nam với bãi biển đẹp, hải sản tươi ngon và khí hậu mát mẻ quanh năm.
+    </p>
+    <p>
+        Không chỉ là nơi nghỉ dưỡng cuối tuần, Vũng Tàu còn mang đến những
+        trải nghiệm văn hóa, ẩm thực và thiên nhiên rất đặc trưng.
+    </p>
+</section>
+
+<section id="diem-den">
+    <h2>Điểm đến nổi bật</h2>
+
+    <div class="places">
+        <div class="place-card">
+            <img src="images/tuongchua.jpg">
+            <h3>Tượng Chúa Kitô</h3>
+            <p>Biểu tượng nổi tiếng của Vũng Tàu, nằm trên Núi Nhỏ.</p>
+        </div>
+
+        <div class="place-card">
+            <img src="images/baisau.jpg">
+            <h3>Bãi Sau</h3>
+            <p>Bãi biển đẹp, nước trong xanh, thích hợp nghỉ dưỡng.</p>
+        </div>
+
+        <div class="place-card">
+            <img src="images/haidang.jpg">
+            <h3>Hải đăng Vũng Tàu</h3>
+            <p>Điểm check-in nổi tiếng, ngắm toàn cảnh thành phố.</p>
+        </div>
+
+        <div class="place-card">
+            <img src="images/baithuyvan.jpg">
+            <h3>Bãi biển Thùy Vân</h3>
+            <p>Bãi biển trung tâm, sôi động và đông vui.</p>
+        </div>
+    </div>
+</section>
+
+<section id="am-thuc">
+    <h2>Ẩm thực Vũng Tàu</h2>
+    <p>
+        Ẩm thực Vũng Tàu đa dạng với các món hải sản tươi sống như mực, tôm,
+        cua, ghẹ cùng các món đặc sản như bánh khọt, lẩu cá đuối.
+    </p>
+</section>
+
+<section id="lien-he">
+    <h2>Góp ý cho trang web</h2>
+
+    <div class="form-gop-y">
+        <label>Họ và tên:</label>
+        <input type="text" id="inputName" placeholder="Nhập tên của bạn">
+
+        <label>Ý kiến của bạn:</label>
+        <textarea id="inputYkien" placeholder="Bạn cảm thấy trang web này thế nào?"></textarea>
+
+        <button id="btnGui">Gửi thông tin</button>
+    </div>
+
+    <h3>Danh sách góp ý gần đây</h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th width="10%">STT</th>
+                <th width="30%">Người đánh giá</th>
+                <th width="60%">Nội dung</th>
+            </tr>
+        </thead>
+        <tbody id="danhSachGopY">
+            <tr id="empty-row">
+                <td colspan="3" style="text-align:center;">Chưa có góp ý nào</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<footer>
+    <p>© 2025 DESIGN BY TUE THIEN & NHU Y</p>
+    <p>0634673637</p>
+</footer>
+
+<script>
+    const btnGui = document.getElementById("btnGui");
+    const oNhapTen = document.getElementById("inputName");
+    const oNhapYkien = document.getElementById("inputYkien");
+    const bangHienThi = document.getElementById("danhSachGopY");
+    const dongTrong = document.getElementById("empty-row");
+
+    let stt = 1;
+
+    btnGui.onclick = function () {
+        const ten = oNhapTen.value.trim();
+        const ykien = oNhapYkien.value.trim();
+
+        if (ten === "" || ykien === "") {
+            alert("Vui lòng nhập đầy đủ thông tin!");
+            return;
+        }
+
+        if (dongTrong) {
+            dongTrong.remove();
+        }
+
+        const hangMoi = `
+            <tr>
+                <td style="text-align:center;">${stt}</td>
+                <td style="font-weight:bold;">${ten}</td>
+                <td>${ykien}</td>
+            </tr>
+        `;
+
+        bangHienThi.innerHTML += hangMoi;
+        stt++;
+        oNhapTen.value = "";
+        oNhapYkien.value = "";
+    };
+</script>
+
+</body>
+</html>
